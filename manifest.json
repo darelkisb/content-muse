@@ -1,9 +1,8 @@
-```json
 {
   "name": "Content Muse",
   "short_name": "Muse",
   "description": "Tu espacio creativo ✨",
-  "start_url": "/content-muse/",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -22,4 +21,3 @@
     }
   ]
 }
-```
