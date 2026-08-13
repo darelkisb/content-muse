@@ -3,7 +3,7 @@
   "name": "Content Muse",
   "short_name": "Muse",
   "description": "Tu espacio creativo ✨",
-  "start_url": "./index.html",
+  "start_url": "/content-muse/",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
